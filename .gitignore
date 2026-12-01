@@ -1,8 +1,10 @@
 build/
 cache/
-*.rpyc
-*.log
 saves/
+libs/
 log.txt
 traceback.txt
 errors.txt
+*.rpyc
+*.rpymc
+*.log
