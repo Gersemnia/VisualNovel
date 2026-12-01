@@ -3,3 +3,6 @@ cache/
 *.rpyc
 *.log
 saves/
+log.txt
+traceback.txt
+errors.txt
